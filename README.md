@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Jerrison Chai**
 
-**AI & Automation Builder** — I turn manual, repetitive work into automated, AI-powered systems.
+**Leveraging AI agents / orchestrating AI agent workflows** — I turn manual, repetitive work into automated, AI-powered systems.
 
 Hands-on and execution-driven: a decade of automation (VBA/Excel → data → web), and the last 2 years building with **AI agents and local LLMs** to ship working solutions in days, not months.
 
